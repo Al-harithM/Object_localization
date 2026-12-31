@@ -1,0 +1,8 @@
+image_id,rel_path,width,height,class_id,class_idx,class_name,bbox_x,bbox_y,bbox_w,bbox_h,x1,y1,x2,y2,area_ratio,aspect_slice,size_slice,split
+1,images/bird_landscape.jpg,64,48,1,0,Black_footed_Albatross,12.0,10.0,32.0,28.0,12.0,10.0,44.0,38.0,0.2917,moderate,medium,train
+2,images/bird_portrait.jpg,48,64,2,1,Laysan_Albatross,10.0,12.0,28.0,40.0,10.0,12.0,38.0,52.0,0.3646,compact,medium,train
+3,images/bird_grayscale.png,64,48,1,0,Black_footed_Albatross,16.0,8.0,32.0,32.0,16.0,8.0,48.0,40.0,0.3333,moderate,medium,train
+4,images/bird_rgba.png,64,48,2,1,Laysan_Albatross,14.0,10.0,36.0,26.0,14.0,10.0,50.0,36.0,0.3047,moderate,medium,val
+5,images/bird_extreme_wide.jpg,150,50,3,2,Sooty_Albatross,20.0,10.0,110.0,30.0,20.0,10.0,130.0,40.0,0.44,extreme,large,train
+6,images/bird_extreme_tall.jpg,50,150,3,2,Sooty_Albatross,10.0,20.0,30.0,110.0,10.0,20.0,40.0,130.0,0.44,extreme,large,val
+7,images/bird_exif_rot90.jpg,48,64,1,0,Black_footed_Albatross,18.0,22.0,12.0,14.0,18.0,22.0,30.0,36.0,0.0547,compact,small,test
